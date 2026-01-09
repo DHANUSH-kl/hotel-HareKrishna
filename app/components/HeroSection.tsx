@@ -20,7 +20,7 @@ export default function HeroSection() {
         
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-semibold text-white tracking-tight leading-[1.1] mb-6 drop-shadow-sm">
           Authentic flavors below.<br />
-          <span className="text-emerald-100 font-serif italic">Serenity above.</span>
+          <span className="text-emerald-100 font-serif italic">Peaceful rest above.</span>
         </h1>
         
         <p className="text-base sm:text-lg text-stone-200 max-w-xl mx-auto leading-relaxed mb-10 font-light">

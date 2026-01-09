@@ -1,84 +1,126 @@
-// app/components/AttractionsSection.tsx
+import React from 'react';
+
 export default function AttractionsSection() {
+  const attractions = [
+    {
+      id: 1,
+      name: "Mysore Palace",
+      distance: "7.5 km",
+      time: "~15 min drive",
+      icon: "lucide:castle",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Mysore+Palace",
+      image: "https://images.unsplash.com/photo-1659126574791-13313aa424bd?q=80&w=2664&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      id: 2,
+      name: "Chamundeshwari Temple",
+      distance: "13 km",
+      time: "~25 min drive",
+      icon: "lucide:landmark",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Chamundeshwari+Temple",
+      image: "https://images.unsplash.com/photo-1557062975-92aa401cee64?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXlzb3JlJTIwY2hhbXVuZGklMjBoaWxsfGVufDB8fDB8fHww"
+    },
+    {
+      id: 3,
+      name: "Devaraja Market",
+      distance: "7 km",
+      time: "~15 min drive",
+      icon: "lucide:shopping-bag",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Devaraja+Market",
+      image: "https://images.borrbo.com/outings/Devaraja%20Market%20Mysore/Devaraja-Market-Ornaments.jpg"
+    },
+    {
+      id: 4,
+      name: "St. Philomena's Church",
+      distance: "6 km",
+      time: "~15 min drive",
+      icon: "lucide:church",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=St+Philomenas+Church",
+      image: "https://www.trawell.in/admin/images/upload/33350995St.PhilomenaCathedral_Main.jpg"
+    },
+    {
+      id: 5,
+      name: "Mysore Zoo",
+      distance: "7 km",
+      time: "~12 min drive",
+      icon: "lucide:paw-print",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Mysore+Zoo",
+      image: "https://thumbs.dreamstime.com/b/beautiful-view-giraffe-zoo-zoological-park-mysore-genus-giraffa-392881198.jpg"
+    },
+    {
+      id: 6,
+      name: "Brindavan Gardens",
+      distance: "24 km",
+      time: "~40 min drive",
+      icon: "lucide:flower",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Brindavan+Gardens",
+      image: "https://www.indiasinvitation.com/wp-content/uploads/2016/09/Brindavan-Garden.jpg"
+    }
+  ];
+
   return (
     <section className="py-24 px-4 sm:px-6 bg-stone-50 border-t border-stone-200">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl font-semibold tracking-tight text-stone-900 mb-2">Nearby Attractions</h2>
-        <p className="text-stone-500 font-light mb-12">Our central location puts you within easy reach of Mysore's most beloved landmarks.</p>
+        <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-stone-900 mb-2">
+          Nearby Attractions
+        </h2>
+        <p className="text-stone-500 font-light text-lg mb-12">
+          Our central location puts you within easy reach of Mysore's most beloved landmarks.
+        </p>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          
-          {/* Attraction 1 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:castle" data-width="20"></span>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {attractions.map((attraction) => (
+            <div
+              key={attraction.id}
+              className="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300"
+            >
+              {/* Image Section */}
+              <div className="relative h-56 overflow-hidden">
+                <img
+                  src={attraction.image}
+                  alt={attraction.name}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-md text-xs font-bold text-stone-800 shadow-sm border border-stone-100 flex items-center gap-1.5">
+                  <span
+                    className="iconify text-emerald-600"
+                    data-icon="lucide:map-pin"
+                    data-width="12"
+                  ></span>
+                  {attraction.distance}
+                </div>
               </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">1.5 km</span>
-            </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">Mysore Palace</h3>
-            <p className="text-stone-500 text-sm">~5 min drive</p>
-          </div>
 
-          {/* Attraction 2 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:landmark" data-width="20"></span>
+              {/* Content Section */}
+              <div className="p-6">
+                <div className="flex justify-between items-start mb-2">
+                  <h3 className="font-bold text-stone-900 text-lg">{attraction.name}</h3>
+                  <span className="text-emerald-700">
+                    <span
+                      className="iconify"
+                      data-icon={attraction.icon}
+                      data-width="20"
+                    ></span>
+                  </span>
+                </div>
+                
+                <p className="text-stone-500 text-sm mb-6 flex items-center gap-2">
+                  <span className="iconify" data-icon="lucide:clock" data-width="14"></span>
+                  {attraction.time}
+                </p>
+                
+                <a
+                  href={attraction.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-stone-200 text-stone-600 text-sm font-semibold hover:bg-stone-50 hover:text-emerald-900 hover:border-emerald-300 transition-all"
+                >
+                  <span className="iconify" data-icon="lucide:navigation" data-width="16"></span>
+                  Get Directions
+                </a>
               </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">13 km</span>
             </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">Chamundeshwari Temple</h3>
-            <p className="text-stone-500 text-sm">~25 min drive</p>
-          </div>
-
-          {/* Attraction 3 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:shopping-bag" data-width="20"></span>
-              </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">1 km</span>
-            </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">Devaraja Market</h3>
-            <p className="text-stone-500 text-sm">~3 min drive</p>
-          </div>
-
-          {/* Attraction 4 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:church" data-width="20"></span>
-              </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">2 km</span>
-            </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">St. Philomena's Church</h3>
-            <p className="text-stone-500 text-sm">~8 min drive</p>
-          </div>
-
-          {/* Attraction 5 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:paw-print" data-width="20"></span>
-              </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">2.5 km</span>
-            </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">Mysore Zoo</h3>
-            <p className="text-stone-500 text-sm">~10 min drive</p>
-          </div>
-
-          {/* Attraction 6 */}
-          <div className="bg-white p-6 rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-              <div className="bg-emerald-100 text-emerald-800 p-2 rounded-lg">
-                <span className="iconify" data-icon="lucide:flower" data-width="20"></span>
-              </div>
-              <span className="text-xs font-bold bg-stone-100 px-2 py-1 rounded text-stone-600">20 km</span>
-            </div>
-            <h3 className="font-bold text-stone-900 text-lg mb-1">Brindavan Gardens</h3>
-            <p className="text-stone-500 text-sm">~35 min drive</p>
-          </div>
+          ))}
         </div>
 
         {/* Check-in Info */}
@@ -87,18 +129,22 @@ export default function AttractionsSection() {
             <h3 className="text-2xl font-semibold mb-2">Ready to Book?</h3>
             <div className="flex gap-8 mt-4 text-stone-300">
               <div>
-                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">Check-in</p>
+                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
+                  Check-in
+                </p>
                 <p className="text-lg font-medium">12:00 PM onwards</p>
               </div>
               <div className="w-px bg-white/20"></div>
               <div>
-                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">Check-out</p>
+                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
+                  Check-out
+                </p>
                 <p className="text-lg font-medium">11:00 AM</p>
               </div>
             </div>
           </div>
-          <a 
-            href="https://wa.me/1234567890" 
+          <a
+            href="https://wa.me/1234567890"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full md:w-auto px-8 py-4 bg-white text-emerald-950 rounded-xl font-bold text-sm tracking-wide hover:bg-emerald-50 transition-colors shadow-lg text-center"

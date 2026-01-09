@@ -19,20 +19,20 @@ export default function LocationSection() {
                 <span className="mt-1 text-emerald-700"><span className="iconify" data-icon="lucide:map-pin" data-width="20"></span></span>
                 <div>
                   <h4 className="font-semibold text-stone-900 text-sm">Our Address</h4>
-                  <p className="text-stone-500 text-sm mt-1 leading-relaxed">No. 12, Heritage Road, City Center<br />Mysore, Karnataka 570001, India</p>
+                  <p className="text-stone-500 text-sm mt-1 leading-relaxed">83-1, Alanahalli<br />Mysore, Karnataka 570028, India</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <span className="mt-1 text-emerald-700"><span className="iconify" data-icon="lucide:phone" data-width="20"></span></span>
                 <div>
                   <h4 className="font-semibold text-stone-900 text-sm">Contact Front Desk</h4>
-                  <p className="text-stone-500 text-sm mt-1">+91 98765 43210</p>
+                  <p className="text-stone-500 text-sm mt-1">+91 97431 99099</p>
                 </div>
               </div>
             </div>
 
             <a 
-              href="https://maps.google.com" 
+              href="https://maps.app.goo.gl/TQTye9GsWbsbTMrp7" 
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex w-fit items-center gap-2 text-white bg-stone-900 px-6 py-3 rounded-lg font-medium text-sm hover:bg-stone-800 transition-colors"
