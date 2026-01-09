@@ -1,4 +1,3 @@
-// app/components/Navbar.tsx
 "use client";
 
 import { useState, useEffect } from "react";
@@ -8,203 +7,171 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  // Handle scroll effects
+  /* ---------------- SCROLL EFFECT ---------------- */
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setIsScrolled(window.scrollY > 24);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Prevent body scroll when menu is open
+  /* ---------------- LOCK BODY SCROLL ---------------- */
   useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
+    document.body.style.overflow = isMenuOpen ? "hidden" : "auto";
   }, [isMenuOpen]);
 
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
-
-  const closeMenu = () => {
+  /* ---------------- SCROLL HANDLER ---------------- */
+  const scrollToSection = (id: string) => {
     setIsMenuOpen(false);
-  };
-
-  const handleNavClick = (sectionId: string) => {
-    closeMenu();
-    
     setTimeout(() => {
-      const element = document.getElementById(sectionId);
-      if (element) {
-        const offset = 80;
-        const elementPosition = element.getBoundingClientRect().top;
-        const offsetPosition = elementPosition + window.pageYOffset - offset;
-        
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: "smooth"
-        });
-      }
+      const el = document.getElementById(id);
+      if (!el) return;
+      const offset = 90;
+      const y = el.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top: y, behavior: "smooth" });
     }, 100);
   };
 
+  const navItems = [
+    { label: "Spaces", id: "curated" },
+    { label: "Dining", id: "dining" },
+    { label: "Stay", id: "stay" },
+    { label: "Location", id: "location" },
+  ];
+
   return (
     <>
-      <nav 
-        className={`fixed w-full z-50 transition-all duration-300 ${
-          isScrolled 
-            ? "bg-white shadow-lg shadow-black/5" 
+      {/* ================= NAVBAR ================= */}
+      <nav
+        className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+          isScrolled
+            ? "bg-white/90 backdrop-blur-xl border-b border-stone-200 shadow-sm"
             : "bg-white"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16 sm:h-20">
-            {/* Logo */}
-            <Link 
-              href="/" 
-              className="flex items-center gap-2 group"
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="h-16 sm:h-20 flex items-center justify-between">
+            {/* LOGO */}
+            <Link
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
-                closeMenu();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                setIsMenuOpen(false);
+                window.scrollTo({ top: 0, behavior: "smooth" });
               }}
+              className="flex items-center gap-3 group"
             >
-              <div className="w-8 h-8 sm:w-9 sm:h-9 bg-gray-900 text-white flex items-center justify-center rounded-lg transition-transform group-hover:scale-105">
-                <span className="iconify" data-icon="lucide:leaf" data-width="18" data-height="18"></span>
+              <div className="w-9 h-9 rounded-xl bg-emerald-950 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+                <span
+                  className="iconify"
+                  data-icon="lucide:leaf"
+                  data-width="18"
+                ></span>
               </div>
-              <span className="font-bold text-lg sm:text-xl tracking-tight text-gray-900">
-                Hotel HareKrishna
+              <span className="font-semibold text-lg sm:text-xl tracking-tight text-stone-900">
+                Hotel Hare Krishna
               </span>
             </Link>
 
-            {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center gap-8">
-              <button
-                onClick={() => handleNavClick('curated')}
-                className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 px-1"
-              >
-                Spaces
-              </button>
-              <button
-                onClick={() => handleNavClick('dining')}
-                className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 px-1"
-              >
-                Dining
-              </button>
-              <button
-                onClick={() => handleNavClick('stay')}
-                className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 px-1"
-              >
-                Stay
-              </button>
-              <button
-                onClick={() => handleNavClick('location')}
-                className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 px-1"
-              >
-                Location
-              </button>
+            {/* DESKTOP NAV */}
+            <div className="hidden md:flex items-center gap-10">
+              {navItems.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.id)}
+                  className="text-sm font-medium text-stone-600 hover:text-emerald-900 transition-colors"
+                >
+                  {item.label}
+                </button>
+              ))}
             </div>
 
-            {/* Desktop CTA */}
-            <div className="hidden md:flex items-center">
-              <a 
-                href="https://wa.me/919743199099" 
-                target="_blank" 
+            {/* DESKTOP CTA */}
+            <div className="hidden md:flex">
+              <a
+                href="https://wa.me/919743199099"
+                target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-gray-900 text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-sm font-medium hover:bg-gray-800 transition-all duration-300 group shadow-lg hover:shadow-xl"
+                className="bg-emerald-950 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-emerald-900 transition-all shadow-md hover:shadow-lg"
               >
-                <span>Enquire Now</span>
-                <span 
-                  className="iconify transition-transform duration-300 group-hover:translate-x-1" 
-                  data-icon="lucide:arrow-right" 
-                  data-width="16"
-                ></span>
+                Enquire Now
               </a>
             </div>
 
-            {/* Mobile Menu Toggle */}
-            <button 
-              className="md:hidden p-2 -mr-2 text-gray-700 hover:text-gray-900 transition-colors"
-              onClick={toggleMenu}
-              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
-              aria-expanded={isMenuOpen}
+            {/* MOBILE TOGGLE (ICON SWAP – NO MORPHING) */}
+            <button
+              onClick={() => setIsMenuOpen((prev) => !prev)}
+              className="md:hidden relative w-10 h-10 flex items-center justify-center rounded-full hover:bg-stone-100 transition-colors"
+              aria-label="Toggle menu"
             >
-              <div className="w-6 h-5 flex flex-col justify-between relative">
-                <span className={`w-6 h-0.5 bg-gray-700 rounded-full transition-all duration-300 ${
-                  isMenuOpen ? "rotate-45 translate-y-2" : ""
-                }`}></span>
-                <span className={`w-6 h-0.5 bg-gray-700 rounded-full transition-all duration-300 ${
-                  isMenuOpen ? "opacity-0" : "opacity-100"
-                }`}></span>
-                <span className={`w-6 h-0.5 bg-gray-700 rounded-full transition-all duration-300 ${
-                  isMenuOpen ? "-rotate-45 -translate-y-2" : ""
-                }`}></span>
-              </div>
+              {/* Hamburger */}
+              <span
+                className={`absolute transition-all duration-200 ease-out ${
+                  isMenuOpen ? "opacity-0 scale-90" : "opacity-100 scale-100"
+                }`}
+              >
+                <span
+                  className="iconify text-stone-800"
+                  data-icon="lucide:menu"
+                  data-width="22"
+                ></span>
+              </span>
+
+              {/* Close */}
+              <span
+                className={`absolute transition-all duration-200 ease-out ${
+                  isMenuOpen ? "opacity-100 scale-100" : "opacity-0 scale-90"
+                }`}
+              >
+                <span
+                  className="iconify text-stone-800"
+                  data-icon="lucide:x"
+                  data-width="22"
+                ></span>
+              </span>
             </button>
           </div>
         </div>
       </nav>
 
-      {/* Mobile Menu Overlay - Fixed position outside nav */}
+      {/* ================= MOBILE MENU ================= */}
       {isMenuOpen && (
         <div className="fixed inset-0 z-40">
           {/* Backdrop */}
-          <div 
-            className="absolute inset-0 bg-black/30 backdrop-blur-sm"
-            onClick={closeMenu}
+          <div
+            className="absolute inset-0 bg-black/40 backdrop-blur-sm"
+            onClick={() => setIsMenuOpen(false)}
           />
-          
-          {/* Menu Panel */}
-          <div className="absolute top-0 right-0 h-screen w-full max-w-sm bg-white shadow-2xl transform transition-transform duration-300 ease-in-out">
-            <div className="h-full flex flex-col pt-20 pb-6 px-6 overflow-y-auto">
-              <div className="flex-1 space-y-2">
-                <button
-                  onClick={() => handleNavClick('curated')}
-                  className="w-full text-left px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition-all duration-200 text-lg"
-                >
-                  Spaces
-                </button>
-                <button
-                  onClick={() => handleNavClick('dining')}
-                  className="w-full text-left px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition-all duration-200 text-lg"
-                >
-                  Dining
-                </button>
-                <button
-                  onClick={() => handleNavClick('stay')}
-                  className="w-full text-left px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition-all duration-200 text-lg"
-                >
-                  The Rooms
-                </button>
-                <button
-                  onClick={() => handleNavClick('location')}
-                  className="w-full text-left px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition-all duration-200 text-lg"
-                >
-                  Location
-                </button>
+
+          {/* Panel */}
+          <div className="absolute right-0 top-0 h-full w-full max-w-sm bg-white shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]">
+            <div className="pt-24 px-6 flex flex-col h-full">
+              <div className="space-y-3">
+                {navItems.map((item) => (
+                  <button
+                    key={item.id}
+                    onClick={() => scrollToSection(item.id)}
+                    className="w-full text-left px-5 py-4 rounded-2xl text-lg font-medium text-stone-700 hover:bg-stone-50 transition"
+                  >
+                    {item.label}
+                  </button>
+                ))}
               </div>
 
-              <div className="mt-8 pt-6 border-t border-gray-100">
-                <a 
-                  href="https://wa.me/919743199099" 
-                  target="_blank" 
+              {/* MOBILE CTA */}
+              <div className="mt-auto pt-8 pb-8 border-t border-stone-200">
+                <a
+                  href="https://wa.me/919743199099"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 bg-gray-900 text-white px-6 py-4 rounded-xl text-base font-medium hover:bg-gray-800 transition-all duration-300 shadow-lg"
-                  onClick={closeMenu}
+                  onClick={() => setIsMenuOpen(false)}
+                  className="w-full block text-center bg-emerald-950 text-white py-4 rounded-2xl font-semibold text-base hover:bg-emerald-900 transition shadow-lg"
                 >
-                  <span className="iconify" data-icon="logos:whatsapp-icon" data-width="20"></span>
-                  <span>Book on WhatsApp</span>
+                  Enquire Now
                 </a>
-                
-                <div className="mt-4 text-center text-sm text-gray-500">
-                  <p>+91 97431 99099</p>
-                  <p className="mt-1 text-xs">24/7 Availability</p>
-                </div>
+
+                <p className="mt-4 text-center text-sm text-stone-500">
+                  +91 97431 99099
+                </p>
               </div>
             </div>
           </div>

@@ -1,4 +1,3 @@
-// app/layout.tsx
 import "./globals.css";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
@@ -10,52 +9,56 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-/* ================= SEO METADATA ================= */
-
 export const metadata: Metadata = {
-  title: "Hotel Hare Krishna Mysore | Banana Leaf Meals & Comfortable Stay",
+  metadataBase: new URL("https://www.hotelharekrishna.in"),
+
+  title: {
+    default: "Hotel Hare Krishna Mysore | Authentic Banana Leaf Meals & Stay",
+    template: "%s | Hotel Hare Krishna Mysore",
+  },
+
   description:
-    "Hotel Hare Krishna Mysore offers authentic South Indian banana leaf meals and comfortable budget stay. Ideal for families, pilgrims & food lovers visiting Mysore.",
+    "Enjoy traditional banana leaf meals and peaceful stay at Hotel Hare Krishna Mysore. Trusted for pure vegetarian food, comfort & hospitality.",
 
   keywords: [
     "Hotel Hare Krishna Mysore",
-    "banana leaf meals in Mysore",
+    "banana leaf meals Mysore",
     "pure veg hotel Mysore",
-    "budget hotel in Mysore",
-    "hotel with food in Mysore",
+    "budget stay in Mysore",
+    "hotel and stay in Mysore",
     "South Indian meals Mysore",
-    "stay near Mysore Palace",
   ],
 
   openGraph: {
     title: "Hotel Hare Krishna Mysore | Authentic Banana Leaf Meals & Stay",
     description:
-      "Enjoy traditional banana leaf meals and peaceful stay at Hotel Hare Krishna Mysore. Trusted for food, comfort & hospitality.",
-    url: "https://hotelharekrishnamysore.com",
+      "Traditional South Indian banana leaf meals and comfortable stay in Mysore. Ideal for families, pilgrims, and food lovers.",
+    url: "https://www.hotelharekrishna.in",
     siteName: "Hotel Hare Krishna Mysore",
     images: [
       {
-        url: "/food-candid3.PNG",
+        url: "/outside.png",
         width: 1200,
         height: 630,
-        alt: "Hotel Hare Krishna Mysore Banana Leaf Meals",
+        alt: "Hotel Hare Krishna Mysore – Authentic Banana Leaf Meals & Stay",
       },
     ],
     locale: "en_IN",
     type: "website",
   },
 
-  robots: {
-    index: true,
-    follow: true,
+  twitter: {
+    card: "summary_large_image",
+    title: "Hotel Hare Krishna Mysore | Authentic Banana Leaf Meals & Stay",
+    description:
+      "Famous for banana leaf meals & peaceful stay in Mysore. Trusted by families and pilgrims.",
+    images: ["/outside.png"],
   },
 
   alternates: {
-    canonical: "https://hotelharekrishnamysore.com",
+    canonical: "https://www.hotelharekrishna.in",
   },
 };
-
-/* ================= ROOT LAYOUT ================= */
 
 export default function RootLayout({
   children,
@@ -65,36 +68,11 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
-        {/* Iconify Icons */}
         <Script
           src="https://code.iconify.design/3/3.1.0/iconify.min.js"
           strategy="afterInteractive"
         />
-
-        {/* Structured Data for Google (Hotel + Restaurant) */}
-        <Script
-          id="ld-json-hotel"
-          type="application/ld+json"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Hotel",
-              name: "Hotel Hare Krishna",
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "Mysore",
-                addressRegion: "Karnataka",
-                addressCountry: "IN",
-              },
-              servesCuisine: "South Indian Vegetarian",
-              priceRange: "₹₹",
-              url: "https://hotelharekrishnamysore.com",
-            }),
-          }}
-        />
       </head>
-
       <body
         className={`${jakarta.className} bg-stone-50 text-stone-900 selection:bg-emerald-200 selection:text-emerald-950`}
       >
