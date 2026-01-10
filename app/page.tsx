@@ -10,6 +10,7 @@ import LocationSection from "@/app/components/LocationSection";
 import AttractionsSection from "@/app/components/AttractionsSection";
 import GallerySection from "@/app/components/GallerySection";
 import Footer from "@/app/components/Footer";
+import GuestReviewsSection from "@/app/components/GuestReviewsSection";
 
 export default function Page() {
   return (
@@ -23,6 +24,7 @@ export default function Page() {
       <AmenitiesSection />
       <LocationSection />
       <AttractionsSection />
+      <GuestReviewsSection />
       <GallerySection />
       <Footer />
     </>
