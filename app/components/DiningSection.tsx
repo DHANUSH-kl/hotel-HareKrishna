@@ -421,7 +421,7 @@ export default function DiningSection() {
               {/* Masala Dosa Focus */}
               <div className="relative rounded-2xl overflow-hidden shadow-xl group">
                 <img 
-                  src="https://images.unsplash.com/photo-1694849789325-914b71ab4075?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWFzYWxhJTIwZG9zYXxlbnwwfHwwfHx8MA%3D%3D" 
+                  src="https://static.vecteezy.com/system/resources/previews/068/494/509/large_2x/masala-dosa-traditional-south-indian-crepe-resting-on-banana-leaf-with-chutney-and-sambar-photo.jpg" 
                   alt="Masala Dosa" 
                   className="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300"
                 />
