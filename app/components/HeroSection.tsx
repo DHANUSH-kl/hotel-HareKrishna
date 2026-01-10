@@ -19,12 +19,12 @@ export default function HeroSection() {
         </div>
         
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-semibold text-white tracking-tight leading-[1.1] mb-6 drop-shadow-sm">
-          Authentic flavors below.<br />
-          <span className="text-emerald-100 font-serif italic">Peaceful rest above.</span>
+          Hotel Hare Krishna<br />
+          {/* <span className="text-emerald-100 font-serif italic"> Pure Vegetarian Hotel & Comfortable Stay in Mysore</span> */}
         </h1>
         
         <p className="text-base sm:text-lg text-stone-200 max-w-xl mx-auto leading-relaxed mb-10 font-light">
-          Experience the city's most celebrated traditional banana leaf meals, then retreat to our boutique sanctuary on the upper floors.
+           Hotel Hare Krishna, Mysore offers authentic banana leaf meals with clean and comfortable stay for families and travelers.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

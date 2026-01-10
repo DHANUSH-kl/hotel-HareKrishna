@@ -12,12 +12,12 @@ type MenuItem = {
   description?: string;
 };
 
-// Selected 30 famous and authentic food items (no prices)
+// Updated to match the correct categories
 const menuItems: MenuItem[] = [
-  // South Indian Breakfast (6 items)
+  // South Indian Breakfast (5 items)
   {
     id: 1,
-    src: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=1974&auto=format&fit=crop",
+    src: "https://ranveerbrar.com/wp-content/uploads/2021/02/Masala-dosa-scaled.jpg",
     alt: "Masala Dosa",
     category: "South Indian Breakfast",
     name: "Masala Dosa",
@@ -25,39 +25,31 @@ const menuItems: MenuItem[] = [
   },
   {
     id: 2,
-    src: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=2070&auto=format&fit=crop",
-    alt: "Mysore Masala Dosa",
-    category: "South Indian Breakfast",
-    name: "Mysore Masala Dosa",
-    description: "With special Mysore chutney spread"
-  },
-  {
-    id: 3,
-    src: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=1974&auto=format&fit=crop",
+    src: "https://b.zmtcdn.com/data/dish_photos/46a/7d5a019c9eec57e019fd4c95a6e8c46a.jpg",
     alt: "Idli with Sambar",
     category: "South Indian Breakfast",
     name: "Idli (2 pieces)",
     description: "Soft steamed rice cakes served with sambar"
   },
   {
-    id: 4,
-    src: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=2070&auto=format&fit=crop",
+    id: 3,
+    src: "https://golers.in/cdn/shop/files/23-5_0005_MeduVada.jpg?v=1750837223&width=2048",
     alt: "Medu Vada",
     category: "South Indian Breakfast",
     name: "Medu Vada",
     description: "Crispy lentil donut with coconut chutney"
   },
   {
-    id: 5,
-    src: "https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=2070&auto=format&fit=crop",
+    id: 4,
+    src: "https://www.vegrecipesofindia.com/wp-content/uploads/2018/09/rava-dosa-recipe-1.jpg",
     alt: "Rava Dosa",
     category: "South Indian Breakfast",
     name: "Rava Dosa",
     description: "Crispy semolina dosa with unique texture"
   },
   {
-    id: 6,
-    src: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1974&auto=format&fit=crop",
+    id: 5,
+    src: "https://maayeka.com/wp-content/uploads/2014/07/poori-bhaji-aloo-tamatar-sabzi.jpg",
     alt: "Poori Bhaji",
     category: "South Indian Breakfast",
     name: "Poori Bhaji",
@@ -66,32 +58,32 @@ const menuItems: MenuItem[] = [
 
   // South Indian Meals (4 items)
   {
-    id: 7,
-    src: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=1971&auto=format&fit=crop",
+    id: 6,
+    src: "https://i0.wp.com/www.chitrasfoodbook.com/wp-content/uploads/2015/05/south-indian-full-meals-lunch-menu.jpg?fit=1879%2C1536&ssl=1",
     alt: "South Indian Thali",
     category: "South Indian Meals",
     name: "South Indian Meals",
     description: "Complete traditional meal on banana leaf"
   },
   {
-    id: 8,
-    src: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1974&auto=format&fit=crop",
+    id: 7,
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bisi_Bele_Bath_%28Bisibelebath%29.JPG/1200px-Bisi_Bele_Bath_%28Bisibelebath%29.JPG",
     alt: "Bisi Bele Bath",
     category: "South Indian Meals",
     name: "Bisi Bele Bath",
     description: "Traditional Karnataka rice dish with lentils"
   },
   {
-    id: 9,
-    src: "https://images.unsplash.com/photo-1563379091339-03246963d9d6?q=80&w=2070&auto=format&fit=crop",
+    id: 8,
+    src: "https://images.archanaskitchen.com/images/recipes/indian/sweet-recipes/Pineapple_Kesari_Bhath_9e29000d52.jpg",
     alt: "Kesari Bath",
     category: "South Indian Meals",
     name: "Kesari Bath",
     description: "Sweet semolina dessert flavored with saffron"
   },
   {
-    id: 10,
-    src: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=1965&auto=format&fit=crop",
+    id: 9,
+    src: "https://www.yummytummyaarthi.com/wp-content/uploads/2014/01/rava-pongal-1.jpg",
     alt: "Butter Pongal",
     category: "South Indian Meals",
     name: "Butter Pongal",
@@ -100,32 +92,32 @@ const menuItems: MenuItem[] = [
 
   // Chinese Starters (4 items)
   {
-    id: 11,
-    src: "https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=2069&auto=format&fit=crop",
+    id: 10,
+    src: "https://www.hookedonheat.com/wp-content/uploads/2006/03/Gobi-Manchurian-HOHV.jpg",
     alt: "Gobi Manchurian",
     category: "Chinese Starters",
     name: "Gobi Manchurian",
     description: "Crispy cauliflower in tangy sauce"
   },
   {
-    id: 12,
-    src: "https://images.unsplash.com/photo-1592415499555-08c6f5d1f5a2?q=80&w=1974&auto=format&fit=crop",
+    id: 11,
+    src: "https://orders.popskitchen.in/storage/2024/09/image-167.png",
     alt: "Paneer Manchurian",
     category: "Chinese Starters",
     name: "Paneer Manchurian",
     description: "Soft paneer cubes in spicy gravy"
   },
   {
-    id: 13,
-    src: "https://images.unsplash.com/photo-1592415499555-08c6f5d1f5a2?q=80&w=1974&auto=format&fit=crop",
+    id: 12,
+    src: "https://myfoodstory.com/wp-content/uploads/2022/06/Veg-Spring-Rolls-3.jpg",
     alt: "Veg Spring Roll",
     category: "Chinese Starters",
     name: "Veg Spring Roll",
     description: "Crispy rolls filled with mixed vegetables"
   },
   {
-    id: 14,
-    src: "https://images.unsplash.com/photo-1592415499555-08c6f5d1f5a2?q=80&w=1974&auto=format&fit=crop",
+    id: 13,
+    src: "https://cdn2.foodviva.com/static-content/food-images/chinese-recipes/baby-corn-manchurian/baby-corn-manchurian.jpg",
     alt: "Baby Corn Manchurian",
     category: "Chinese Starters",
     name: "Baby Corn Manchurian",
@@ -134,102 +126,110 @@ const menuItems: MenuItem[] = [
 
   // Tandoori Starters (3 items)
   {
-    id: 15,
-    src: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=1921&auto=format&fit=crop",
+    id: 14,
+    src: "https://www.indianveggiedelight.com/wp-content/uploads/2021/08/air-fryer-paneer-tikka-featured.jpg",
     alt: "Paneer Tikka",
     category: "Tandoori Starters",
     name: "Paneer Tikka",
     description: "Marinated cottage cheese grilled in tandoor"
   },
   {
-    id: 16,
-    src: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=1921&auto=format&fit=crop",
+    id: 15,
+    src: "https://img.clevup.in/360704/harabharakabab-1745912843582.jpeg?format=webp",
     alt: "Hara Bara Kebab",
     category: "Tandoori Starters",
     name: "Hara Bara Kebab",
     description: "Spinach and paneer kebabs"
   },
   {
-    id: 17,
-    src: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?q=80&w=1921&auto=format&fit=crop",
+    id: 16,
+    src: "https://orders.popskitchen.in/storage/2024/09/image-349.png",
     alt: "Tandoori Veg Platter",
     category: "Tandoori Starters",
     name: "Tandoori Veg Platter",
     description: "Assorted grilled vegetables and paneer"
   },
 
-  // North Indian Main Course (5 items)
+  // North Indian (5 items) - Updated category name
   {
-    id: 18,
-    src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop",
+    id: 17,
+    src: "https://pipingpotcurry.com/wp-content/uploads/2025/07/Instant-pot-paneer-butter-masala-PipingPotCurry.jpg",
     alt: "Paneer Butter Masala",
-    category: "North Indian Main Course",
+    category: "North Indian",
     name: "Paneer Butter Masala",
     description: "Paneer in rich tomato and cream gravy"
   },
   {
-    id: 19,
-    src: "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2069&auto=format&fit=crop",
+    id: 18,
+    src: "https://www.indianveggiedelight.com/wp-content/uploads/2017/10/palak-paneer-recipe-featured.jpg",
     alt: "Palak Paneer",
-    category: "North Indian Main Course",
+    category: "North Indian",
     name: "Palak Paneer",
     description: "Paneer cubes in creamy spinach gravy"
   },
   {
-    id: 20,
-    src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop",
+    id: 19,
+    src: "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_960,w_960//InstamartAssets/dal_tadka.webp?updatedAt=1727162171184",
     alt: "Dal Tadka",
-    category: "North Indian Main Course",
+    category: "North Indian",
     name: "Dal Tadka",
     description: "Lentils tempered with spices"
   },
   {
-    id: 21,
-    src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop",
+    id: 20,
+    src: "https://myfoodstory.com/wp-content/uploads/2022/04/Veg-Kolhapuri-3.jpg",
     alt: "Veg Kolhapuri",
-    category: "North Indian Main Course",
+    category: "North Indian",
     name: "Veg Kolhapuri",
     description: "Spicy mixed vegetable curry"
   },
   {
-    id: 22,
-    src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop",
+    id: 21,
+    src: "https://palatesdesire.com/wp-content/uploads/2022/09/mushroom-masala-recipe@palates-desire.jpg",
     alt: "Mushroom Masala",
-    category: "North Indian Main Course",
+    category: "North Indian",
     name: "Mushroom Masala",
     description: "Mushrooms in spicy masala gravy"
   },
 
-  // Rice & Biryani (3 items)
+  // Rice & Biryani (4 items) - Added one more item
   {
-    id: 23,
-    src: "https://images.unsplash.com/photo-1563379091339-03246963d9d6?q=80&w=2070&auto=format&fit=crop",
+    id: 22,
+    src: "https://www.cookingcarnival.com/wp-content/uploads/2025/09/Vegetable-Dum-Biryani-5.jpg",
     alt: "Veg Biriyani",
     category: "Rice & Biryani",
     name: "Veg Biriyani",
     description: "Aromatic basmati rice with vegetables"
   },
   {
-    id: 24,
-    src: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1974&auto=format&fit=crop",
+    id: 23,
+    src: "https://masalachilli.com/wp-content/uploads/2020/06/Instant-Pot-Jeera-Rice-2.jpg",
     alt: "Jeera Rice",
     category: "Rice & Biryani",
     name: "Jeera Rice",
     description: "Basmati rice flavored with cumin seeds"
   },
   {
-    id: 25,
-    src: "https://images.unsplash.com/photo-1563379091339-03246963d9d6?q=80&w=2070&auto=format&fit=crop",
+    id: 24,
+    src: "https://www.kuchpakrahahai.in/wp-content/uploads/2017/12/Veg-Pulao.jpg",
     alt: "Veg Pulao",
     category: "Rice & Biryani",
     name: "Veg Pulao",
     description: "Fragrant rice with mixed vegetables"
   },
+  {
+    id: 25,
+    src: "https://www.archanaskitchen.com/images/archanaskitchen/1-Author/Neha_Mathur/Achari_Paneer_Pulao_Recipe_Party_Food.jpg",
+    alt: "Paneer Pulao",
+    category: "Rice & Biryani",
+    name: "Paneer Pulao",
+    description: "Fragrant rice with paneer cubes"
+  },
 
   // Beverages (2 items)
   {
     id: 26,
-    src: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1999&auto=format&fit=crop",
+    src: "https://sipmagic.in/cdn/shop/files/SouthFilter2_1200x1200.webp?v=1708318933",
     alt: "Filter Coffee",
     category: "Beverages",
     name: "Filter Coffee",
@@ -237,7 +237,7 @@ const menuItems: MenuItem[] = [
   },
   {
     id: 27,
-    src: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop",
+    src: "https://www.12taste.com/in/wp-content/uploads/2023/02/lemonade-glass-limes-bamble-background-scaled.jpg",
     alt: "Fresh Lime Soda",
     category: "Beverages",
     name: "Fresh Lime Soda",
@@ -247,7 +247,7 @@ const menuItems: MenuItem[] = [
   // Desserts (3 items)
   {
     id: 28,
-    src: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=1980&auto=format&fit=crop",
+    src: "https://prashantcorner.com/cdn/shop/files/DakGulabJamunSR-2.jpg?v=1718083866",
     alt: "Gulab Jamoon",
     category: "Desserts",
     name: "Gulab Jamoon",
@@ -255,7 +255,7 @@ const menuItems: MenuItem[] = [
   },
   {
     id: 29,
-    src: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=1965&auto=format&fit=crop",
+    src: "https://media.istockphoto.com/id/174849692/photo/ice-cream-and-fruits.jpg?s=612x612&w=0&k=20&c=ExH1Ui9CHYH5kHYtJplLUZIipWnYBTMhLx9Y6iwvIKE=",
     alt: "Fruit Salad with Ice Cream",
     category: "Desserts",
     name: "Fruit Salad with Ice Cream",
@@ -263,7 +263,7 @@ const menuItems: MenuItem[] = [
   },
   {
     id: 30,
-    src: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=1980&auto=format&fit=crop",
+    src: "https://thephotowali.wordpress.com/wp-content/uploads/2024/01/img_20240109_1006275885638933319050821.jpg",
     alt: "Carrot Halwa",
     category: "Desserts",
     name: "Carrot Halwa",
@@ -271,14 +271,14 @@ const menuItems: MenuItem[] = [
   }
 ];
 
-// Menu categories with counts (all categories have items)
+// Menu categories with correct counts
 const menuCategories = [
   { id: "all", name: "All", count: menuItems.length },
   { id: "southbreakfast", name: "South Indian Breakfast", count: menuItems.filter(item => item.category === "South Indian Breakfast").length },
   { id: "southmeals", name: "South Indian Meals", count: menuItems.filter(item => item.category === "South Indian Meals").length },
   { id: "chinese", name: "Chinese Starters", count: menuItems.filter(item => item.category === "Chinese Starters").length },
   { id: "tandoori", name: "Tandoori Starters", count: menuItems.filter(item => item.category === "Tandoori Starters").length },
-  { id: "north", name: "North Indian", count: menuItems.filter(item => item.category === "North Indian Main Course").length },
+  { id: "north", name: "North Indian", count: menuItems.filter(item => item.category === "North Indian").length },
   { id: "rice", name: "Rice & Biryani", count: menuItems.filter(item => item.category === "Rice & Biryani").length },
   { id: "beverages", name: "Beverages", count: menuItems.filter(item => item.category === "Beverages").length },
   { id: "desserts", name: "Desserts", count: menuItems.filter(item => item.category === "Desserts").length }
@@ -377,7 +377,7 @@ export default function DiningSection() {
                   <div className="grid grid-cols-2 gap-3">
                     <div className="bg-white p-4 rounded-lg border border-stone-200">
                       <div className="text-sm font-medium text-emerald-800 mb-1">South Indian Breakfast</div>
-                      <div className="text-xs text-stone-500">6 items</div>
+                      <div className="text-xs text-stone-500">5 items</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg border border-stone-200">
                       <div className="text-sm font-medium text-emerald-800 mb-1">North Indian Curries</div>
@@ -507,7 +507,7 @@ export default function DiningSection() {
               </div>
 
               {/* Menu Grid */}
-              <div className="overflow-y-auto max-h-[calc(90vh-140px)] p-6">
+              <div className="overflow-y-auto max-h-[calc(90vh-140px)] p-6 pb-20">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                   {filteredItems.map((item) => (
                     <div
@@ -550,7 +550,7 @@ export default function DiningSection() {
               </div>
 
               {/* Footer */}
-              <div className="sticky bottom-0 bg-white border-t border-stone-200 px-6 py-4 text-center text-sm text-stone-500">
+              <div className="absolute bottom-0 left-0 right-0 bg-white border-t border-stone-200 px-6 py-4 text-center text-sm text-stone-500">
                 <p>{filteredItems.length} items shown • Click any item to view details • All dishes available</p>
               </div>
             </div>

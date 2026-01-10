@@ -124,34 +124,42 @@ export default function AttractionsSection() {
         </div>
 
         {/* Check-in Info */}
-        <div className="mt-12 bg-emerald-950 text-white rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
-          <div>
-            <h3 className="text-2xl font-semibold mb-2">Ready to Book?</h3>
-            <div className="flex gap-8 mt-4 text-stone-300">
-              <div>
-                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
-                  Check-in
-                </p>
-                <p className="text-lg font-medium">12:00 PM onwards</p>
-              </div>
-              <div className="w-px bg-white/20"></div>
-              <div>
-                <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
-                  Check-out
-                </p>
-                <p className="text-lg font-medium">11:00 AM</p>
-              </div>
-            </div>
-          </div>
-          <a
-            href="https://wa.me/1234567890"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full md:w-auto px-8 py-4 bg-white text-emerald-950 rounded-xl font-bold text-sm tracking-wide hover:bg-emerald-50 transition-colors shadow-lg text-center"
-          >
-            Check Availability Now
-          </a>
-        </div>
+       <div className="mt-12 bg-emerald-950 text-white rounded-2xl p-6 sm:p-8 md:p-12 flex flex-col lg:flex-row items-center justify-between gap-6 md:gap-8 shadow-xl">
+  <div className="w-full lg:w-auto">
+    <h3 className="text-xl sm:text-2xl font-semibold mb-2 text-center lg:text-left">Ready to Book?</h3>
+    <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-8 mt-4 text-stone-300">
+      <div className="text-center sm:text-left">
+        <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
+          Check-in
+        </p>
+        <p className="text-base sm:text-lg font-medium">12:00 PM onwards</p>
+      </div>
+      
+      {/* Vertical divider - only visible on sm and above */}
+      <div className="hidden sm:block w-px h-8 bg-white/20 self-center"></div>
+      
+      {/* Horizontal divider - only visible on mobile */}
+      <div className="block sm:hidden w-full h-px bg-white/20"></div>
+      
+      <div className="text-center sm:text-left">
+        <p className="text-xs uppercase tracking-wider text-emerald-400 font-bold mb-1">
+          Check-out
+        </p>
+        <p className="text-base sm:text-lg font-medium">11:00 AM</p>
+      </div>
+    </div>
+  </div>
+  
+  {/* Button - Full width on mobile, auto on larger screens */}
+  <a
+    href="https://wa.me/1234567890"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full lg:w-auto px-6 sm:px-8 py-3 sm:py-4 bg-white text-emerald-950 rounded-xl font-bold text-sm tracking-wide hover:bg-emerald-50 transition-colors shadow-lg text-center whitespace-nowrap"
+  >
+    Enquire Now
+  </a>
+</div>
       </div>
     </section>
   );
