@@ -8,10 +8,10 @@ export default function LocationSection() {
           <div className="flex flex-col justify-center">
             <span className="text-emerald-700 font-semibold tracking-wider text-xs uppercase mb-2 block">Location</span>
             <h2 className="text-3xl md:text-5xl font-semibold text-stone-900 tracking-tight mb-6">
-              Located in the Heart of Mysore
+              Located at the entrance of Mysuru 
             </h2>
             <p className="text-stone-600 leading-relaxed mb-8 text-lg font-light">
-              Easy access to all major attractions. Start your Mysore adventure from here. We are situated centrally, making it effortless to explore the rich heritage of the city.
+             Visit us before the start of your journey.
             </p>
             
             <div className="bg-stone-50 p-6 rounded-2xl border border-stone-100 mb-8">
