@@ -19,12 +19,12 @@ export default function Page() {
       <HeroSection />
       <CuratedSpaces />
       <DiningSection />
-      <GuestsSection />
       <StaySection />
       <AmenitiesSection />
       <LocationSection />
       <AttractionsSection />
       <GuestReviewsSection />
+      <GuestsSection />
       <GallerySection />
       <Footer />
     </>
