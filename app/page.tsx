@@ -21,9 +21,9 @@ export default function Page() {
       <DiningSection />
       <StaySection />
       <AmenitiesSection />
+      <GuestReviewsSection />
       <LocationSection />
       <AttractionsSection />
-      <GuestReviewsSection />
       <GuestsSection />
       <GallerySection />
       <Footer />
