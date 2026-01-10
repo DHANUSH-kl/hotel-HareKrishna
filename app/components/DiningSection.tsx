@@ -437,7 +437,7 @@ export default function DiningSection() {
               {/* South Indian Meals */}
               <div className="relative rounded-2xl overflow-hidden shadow-xl group">
                 <img 
-                  src="https://images.unsplash.com/photo-1742281258189-3b933879867a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHNvdXRoJTIwaW5kaWFuJTIwbWVhbHN8ZW58MHx8MHx8fDA%3D" 
+                  src="https://media.istockphoto.com/id/483405040/photo/south-indian-meals-on-banana-leaf.jpg?s=612x612&w=0&k=20&c=WUFvAWQgxT44QW1JHS5c_QiB_RDf2hkR2hf4Kpk_lzA=" 
                   alt="South Indian Thali" 
                   className="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300"
                 />

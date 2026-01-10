@@ -14,8 +14,8 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="font-bold text-stone-900 text-xs uppercase tracking-wider mb-4">Contact</h4>
-            <p className="text-stone-500 text-sm leading-relaxed hover:text-emerald-800 transition-colors cursor-pointer">+91 98765 43210</p>
-            <p className="text-stone-500 text-sm leading-relaxed hover:text-emerald-800 transition-colors cursor-pointer">hello@leafandstone.com</p>
+            <p className="text-stone-500 text-sm leading-relaxed hover:text-emerald-800 transition-colors cursor-pointer">+91 96116 96059</p>
+            <p className="text-stone-500 text-sm leading-relaxed hover:text-emerald-800 transition-colors cursor-pointer">hotelharekrishnamysuru@gmail.com</p>
           </div>
           <div>
             <h4 className="font-bold text-stone-900 text-xs uppercase tracking-wider mb-4">Social</h4>
