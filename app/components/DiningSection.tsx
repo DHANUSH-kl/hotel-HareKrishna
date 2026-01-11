@@ -361,7 +361,7 @@ export default function DiningSection() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <span className="text-emerald-700 font-semibold tracking-wider text-xs uppercase mb-2 block">Hotel Mysore Holidays</span>
+              <span className="text-emerald-700 font-semibold tracking-wider text-xs uppercase mb-2 block">Hotel HareKrishna</span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-stone-900 tracking-tight mb-6">
                 Authentic South Indian
                 <br />

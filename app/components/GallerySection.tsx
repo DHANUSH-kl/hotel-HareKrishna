@@ -41,6 +41,55 @@ const galleryItems: GalleryItem[] = [
     alt: "Hotel Exterior",
     category: "hotel",
   },
+  {
+    id: 10,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134435/hotel%20harekrishna/outside2_w46ra7.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 11,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134822/hotel%20harekrishna/kitchen_sjqnpj.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 12,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134390/hotel%20harekrishna/hotel3_a209d1.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 13,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134392/hotel%20harekrishna/reception2_mv36eh.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 14,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134498/hotel%20harekrishna/food-serve1_z8c1l9.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 15,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134482/hotel%20harekrishna/food_k8ep1p.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 16,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134328/hotel%20harekrishna/food-serve2_bmzmky.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+  {
+    id: 17,
+    src: "https://res.cloudinary.com/di4nynvj6/image/upload/v1768134440/hotel%20harekrishna/eating-food_szlzhl.jpg",
+    alt: "Restaurant Dining",
+    category: "hotel",
+  },
+
 
   // STAY & ROOMS
   {

@@ -97,7 +97,7 @@ export default function StaySection() {
             </div>
 
             <a
-              href="https://wa.me/1234567890"
+              href="https://wa.me/9611696059"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white text-emerald-950 px-6 py-3 rounded-lg font-semibold text-sm hover:bg-stone-200 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto"

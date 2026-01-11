@@ -88,7 +88,7 @@ export default function Navbar() {
             {/* DESKTOP CTA */}
             <div className="hidden md:flex">
               <a
-                href="https://wa.me/919743199099"
+                href="https://wa.me/9611696059"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-emerald-950 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-emerald-900 transition-all shadow-md hover:shadow-lg"
@@ -160,7 +160,7 @@ export default function Navbar() {
               {/* MOBILE CTA */}
               <div className="mt-auto pt-8 pb-8 border-t border-stone-200">
                 <a
-                  href="https://wa.me/919743199099"
+                  href="https://wa.me/9611696059"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setIsMenuOpen(false)}
@@ -170,7 +170,7 @@ export default function Navbar() {
                 </a>
 
                 <p className="mt-4 text-center text-sm text-stone-500">
-                  +91 97431 99099
+                  +91 96116 96059
                 </p>
               </div>
             </div>
